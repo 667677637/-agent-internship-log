@@ -1,6 +1,5 @@
 『我的 Agent 应用实习学习与投递日
 志』
-CS50P Week 0–4（12.28-1.3） 重点；Python 基础；CLI 单词本 v1；GitHub 首次上传
 日期	学习内容（约 5 小时）	当天产出
 12/28 周一	装环境：Python / VS Code / Git；CS50P Week 0：函数、变量、类型、f-string	hello.py；温度转换 / 简单计算器；Git 第一次提交
 12/29 周二	CS50P Week 1：条件、布尔、比较	成绩等级判断、比较大小等 5 个小练习
